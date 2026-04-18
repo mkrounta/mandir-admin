@@ -1,36 +1,128 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛕 Mandir Admin Panel
 
-## Getting Started
+A clean and simple admin panel built to manage devotional content for the Mandir mobile application. This panel allows admins to control app content like home banner, quotes, mandir details, and more.
 
-First, run the development server:
+---
+
+## 🚀 Tech Stack
+
+* Next.js (App Router)
+* Tailwind CSS
+* JavaScript (Client Components)
+* REST API Integration (Node.js backend)
+
+---
+
+## 📌 Features
+
+* 🔐 Admin Login (JWT Authentication)
+* 📊 Dashboard (Basic Overview UI)
+* 🧭 Sidebar Navigation (Responsive + Collapsible)
+* 🏠 Home Management (Banner & Daily Quote)
+* 🛕 Mandir Information Management
+* 🎵 Aarti / Bhajan Section (UI Ready)
+* 🔒 Route Protection (Token-based)
+* 🚪 Logout Functionality
+
+---
+
+## 📁 Project Structure
+
+```
+app/
+ ├── login/
+ ├── dashboard/
+ │    ├── page.tsx
+ │    ├── home/
+ │    ├── mandir/
+ │    ├── aarti/
+ │    └── layout.tsx
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mkrounta/mandir-admin.git
+cd mandir-admin
+```
+
+---
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3. Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open in browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🔗 Backend Connection
 
-To learn more about Next.js, take a look at the following resources:
+Make sure backend is running on:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+http://localhost:5000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+APIs used:
 
-## Deploy on Vercel
+* `/api/admin/login`
+* `/api/home`
+* `/api/home/update`
+* `/api/mandir`
+* `/api/mandir/update`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔐 Authentication
+
+* JWT token is stored in localStorage
+* Protected routes under `/dashboard`
+* Unauthorized users are redirected to login page
+
+---
+
+## 📌 Notes
+
+* This panel is designed for simplicity and speed
+* UI is responsive and works across devices
+* Built as part of a larger Mandir App system (Flutter + Node.js)
+
+---
+
+## 🚀 Future Improvements
+
+* File upload UI (image/audio)
+* Aarti/Bhajan CRUD
+* Category & content management
+* Better dashboard analytics
+
+---
+
+## 👨‍💻 Developer
+
+Developed by **Munish Rounta**
+
+---
+
+## 📄 License
+
+This project is for internal / client use.
