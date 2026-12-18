@@ -119,7 +119,7 @@ APIs used:
 
 ## 👨‍💻 Developer
 
-Developed by **Munish Rounta**
+Developed by **Munish Kumar**
 
 ---
 
